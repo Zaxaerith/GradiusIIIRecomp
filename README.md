@@ -1,5 +1,20 @@
 # Gradius III Recomp (Windows x64 Native Recompilation)
 
+<p align="center"><img src="docs/media/banner.svg" alt="Gradius III  Recomp" width="100%"></p>
+
+<p align="center">
+  <img alt="original: SNES" src="https://img.shields.io/badge/original-SNES-7664a7?style=flat-square">
+  <img alt="published binaries: Windows x64" src="https://img.shields.io/badge/published%20binaries-Windows%20x64-0078D4?style=flat-square">
+  <a href="https://github.com/RetroPortingToolKit/snesrecomp"><img alt="framework: SNESRecomp" src="https://img.shields.io/badge/framework-SNESRecomp-526d85?style=flat-square"></a>
+  <a href="LICENSE"><img alt="project license: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/project%20license-PolyForm%20Noncommercial%201.0.0-506779?style=flat-square"></a>
+  <img alt="status: Preview" src="https://img.shields.io/badge/status-Preview-b38a42?style=flat-square">
+  <a href="https://github.com/Zaxaerith/GradiusIIIRecomp/releases"><img alt="Published release (including previews)" src="https://img.shields.io/github/v/release/Zaxaerith/GradiusIIIRecomp?style=flat-square&amp;include_prereleases"></a>
+</p>
+<p align="center"><a href="https://github.com/Zaxaerith/GradiusIIIRecomp/releases">Downloads &amp; releases</a> · <a href="https://github.com/Zaxaerith/GradiusIIIRecomp/issues">Issues</a> · <a href="LICENSE">License</a></p>
+<p align="center">Unofficial project · Bring your own legally obtained ROM · See verified scope below</p>
+
+---
+
 A high-performance, native Windows x64 static binary recompilation of **Gradius III** (SNES, USA), built on the [snesrecomp](https://github.com/RetroPortingToolKit/snesrecomp) framework with an integrated [recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui) launcher.
 
 > [!IMPORTANT]
